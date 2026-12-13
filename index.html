@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMIVITAL S.A.S. - Ambulancias Privadas 24/7</title>
+    <!-- Cargamos Tailwind CSS mediante CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- BARRA SUPERIOR DE EMERGENCIA (Sticky para que siempre esté visible) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <!-- Barra de alerta rápida superior -->
+        <div class="bg-red-600 text-white text-xs sm:text-sm font-semibold py-2 px-4 text-center flex justify-center items-center gap-2">
+            <span>🚨 ¡Línea de Emergencia 24/7 Disponible!</span>
+            <a href="tel:+573112865633" class="underline hover:text-gray-200 font-bold">Llamar Ahora: +57 311 286 5633</a>
+        </div>
+
+        <!-- Menú Principal de Navegación -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logotipo -->
+            <div class="flex items-center gap-3">
+                <img src="assets/Logo/logo.jpg" 
+                     alt="Logo SAMIVITAL S.A.S. - Traslado Asistencial Seguro" 
+                     class="w-12 h-12 rounded-full object-cover border border-blue-100 shadow-sm shrink-0">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl font-black text-blue-700 tracking-wider">SAMI<span class="text-red-600">VITAL</span> <span class="text-blue-700 text-base font-semibold">S.A.S.</span></span>
+                    <span class="hidden sm:inline text-xs text-gray-500 border-l pl-2">Ambulancias Privadas</span>
+                </div>
+            </div>
+
+            <!-- Enlaces de navegación (Escritorio) -->
+            <div class="hidden md:flex items-center gap-8 font-medium text-gray-600">
+                <button type="button" onclick="abrirModal('modalServicios')" class="hover:text-blue-600 transition-colors cursor-pointer">Servicios</button>
+                <button type="button" onclick="abrirModal('modalCobertura')" class="hover:text-blue-600 transition-colors cursor-pointer">
+                    Cobertura
+                </button>
+            </div>
+
+            <!-- Botones de acción rápida -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button type="button" onclick="abrirModal('modalEmpresa')" 
+                        class="bg-blue-700 hover:bg-blue-800 text-white font-bold px-3 sm:px-4 py-2.5 rounded-lg shadow transition-all text-xs sm:text-sm cursor-pointer">
+                    🏥 ¿Quiénes somos?
+                </button>
+
+                <a href="https://wa.me/573112865633?text=Hola%20SAMIVITAL%20S.A.S.,%20necesito%20información%20sobre%20un%20servicio%20de%20ambulancia" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="bg-green-600 hover:bg-green-700 text-white font-bold px-3 sm:px-4 py-2.5 rounded-lg shadow transition-all flex items-center gap-1 sm:gap-2 text-xs sm:text-sm">
+                   💬 WhatsApp 24/7
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN 1: PORTADA PRINCIPAL (HERO) Y FLOTA DE AMBULANCIAS -->
+    <section class="bg-gradient-to-br from-blue-50 via-white to-red-50/40 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Columna Izquierda: Propuesta de valor y botones -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="inline-flex items-center gap-2 bg-red-100 text-red-700 text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wide">
+                        🚑 Atención Prehospitalaria y Traslados 24/7
+                    </span>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 leading-tight">
+                        Traslado Asistencial Seguro con 
+                        <span class="block mt-1">
+                            <span class="text-blue-700">SAMI</span><span class="text-red-600">VITAL</span> <span class="text-blue-700 text-2xl sm:text-3xl font-bold">S.A.S.</span>
+                        </span>
+                    </h1>
+
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                        Unidades móviles <strong>TAB</strong> (Básico) y <strong>TAM</strong> (Medicalizado) equipadas con tecnología biomédica, cubrimiento de eventos y áreas protegidas en <strong>Bogotá D.C., alrededores y a nivel nacional</strong>.
+                    </p>
+
+                    <!-- Botones de acción inmediata -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                        <a href="tel:+573112865633" 
+                           class="bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-red-600/20 text-center transition-all flex items-center justify-center gap-2">
+                            📞 Llamar Ahora: +57 311 286 5633
+                        </a>
+                        <a href="https://wa.me/573112865633?text=Hola%20SAMIVITAL%20S.A.S.,%20necesito%20cotizar%20un%20servicio%20de%20ambulancia" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-green-600/20 text-center transition-all flex items-center justify-center gap-2">
+                            💬 Cotizar por WhatsApp
+                        </a>
+                    </div>
+
+                    <!-- 3 Pilares rápidos -->
+                    <div class="grid grid-cols-3 gap-3 pt-4 border-t border-gray-200/80 text-center sm:text-left">
+                        <div>
+                            <p class="text-lg sm:text-xl font-black text-blue-700">24 / 7</p>
+                            <p class="text-xs text-gray-600 font-medium">Disponibilidad continua</p>
+                        </div>
+                        <div>
+                            <p class="text-lg sm:text-xl font-black text-red-600">TAB y TAM</p>
+                            <p class="text-xs text-gray-600 font-medium">Unidades habilitadas</p>
+                        </div>
+                        <div>
+                            <p class="text-lg sm:text-xl font-black text-blue-700">Nacional</p>
+                            <p class="text-xs text-gray-600 font-medium">Bogotá, alrededores y país</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Visor interactivo de la carpeta img_ambulancias_ -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white p-3 sm:p-4 rounded-2xl shadow-xl border border-gray-100">
+                        <div class="relative rounded-xl overflow-hidden bg-gray-900 h-72 sm:h-96 flex items-center justify-center">
+                            <img id="fotoAmbulanciaPrincipal" 
+                                 src="assets/img_ambulancias_/1.jpg" 
+                                 alt="Flota de ambulancias SAMIVITAL S.A.S." 
+                                 class="w-full h-full object-contain transition-all duration-300">
+                            
+                            <span class="absolute top-3 left-3 bg-blue-700/90 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">
+                                Nuestra Flota Móvil
+                            </span>
+
+                            <button type="button" onclick="cambiarFotoAmbulancia(-1)" 
+                                    class="absolute left-3 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 font-bold w-9 h-9 rounded-full shadow flex items-center justify-center cursor-pointer transition-all"
+                                    title="Anterior">
+                                ❮
+                            </button>
+                            <button type="button" onclick="cambiarFotoAmbulancia(1)" 
+                                    class="absolute right-3 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 font-bold w-9 h-9 rounded-full shadow flex items-center justify-center cursor-pointer transition-all"
+                                    title="Siguiente">
+                                ❯
+                            </button>
+                        </div>
+
+                        <!-- Miniaturas de las fotos de ambulancias -->
+                        <div class="grid grid-cols-9 gap-1.5 mt-3">
+                            <img onclick="seleccionarFotoAmbulancia(0)" src="assets/img_ambulancias_/1.jpg" alt="Ambulancia 1" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer ring-2 ring-blue-700 opacity-100 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(1)" src="assets/img_ambulancias_/2.jpg" alt="Ambulancia 2" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(2)" src="assets/img_ambulancias_/3.jpg" alt="Ambulancia 3" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(3)" src="assets/img_ambulancias_/4.jpg" alt="Ambulancia 4" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(4)" src="assets/img_ambulancias_/5.jpg" alt="Ambulancia 5" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(5)" src="assets/img_ambulancias_/6.jpg" alt="Ambulancia 6" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(6)" src="assets/img_ambulancias_/7.jpg" alt="Ambulancia 7" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(7)" src="assets/img_ambulancias_/8.jpg" alt="Ambulancia 8" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoAmbulancia(8)" src="assets/img_ambulancias_/29.jpg" alt="Ambulancia 29" class="thumb-amb h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: OPERACIÓN Y TRASLADOS SEGUROS -->
+    <section class="bg-white py-14 lg:py-20 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de la sección -->
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wide">
+                    Operación Asistencial en Ruta
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-3">
+                    Traslados Seguros y Acompañamiento Clínico
+                </h2>
+                <p class="text-gray-600 text-base sm:text-lg mt-3 leading-relaxed">
+                    Realizamos traslados asistenciales bajo protocolos clínicos, con monitoreo constante, equipos biomédicos y tripulación preparada para cada nivel de complejidad.
+                </p>
+            </div>
+
+            <!-- Cuadrícula de 3 tarjetas con carpeta img_traslados_ -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Tarjeta 1 -->
+                <article class="bg-gray-50 rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="h-64 bg-gray-900 overflow-hidden flex items-center justify-center">
+                        <img src="assets/img_traslados_/32.jpg" 
+                             alt="Monitoreo y atención asistencial durante traslado SAMIVITAL S.A.S." 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Traslado Asistencial</span>
+                            <h3 class="text-xl font-bold text-gray-900 mt-1">Traslado Asistencial Básico (TAB)</h3>
+                            <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                Traslados programados y asistenciales con vigilancia continua, insumos básicos y tripulación capacitada para pacientes estables.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="bg-gray-50 rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="h-64 bg-gray-900 overflow-hidden flex items-center justify-center">
+                        <img src="assets/img_traslados_/33.jpg" 
+                             alt="Equipo biomédico y soporte especializado en traslado SAMIVITAL S.A.S." 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-red-600">Soporte Avanzado</span>
+                            <h3 class="text-xl font-bold text-gray-900 mt-1">Traslado Asistencial Medicalizado (TAM)</h3>
+                            <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                Unidades equipadas con monitorización y soporte clínico especializado para traslados de mayor complejidad o requerimientos críticos.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="bg-gray-50 rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="h-64 bg-gray-900 overflow-hidden flex items-center justify-center">
+                        <img src="assets/img_traslados_/35.jpg" 
+                             alt="Atención y continuidad asistencial a bordo SAMIVITAL S.A.S." 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Continuidad Asistencial</span>
+                            <h3 class="text-xl font-bold text-gray-900 mt-1">Atención y Soporte en Trayecto</h3>
+                            <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                Acompañamiento asistencial permanente desde la recogida hasta la entrega institucional o domiciliaria con total seguridad.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: PERSONAL CAPACITADO -->
+    <section id="personal" class="bg-gray-50 py-14 lg:py-20 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Columna Izquierda: Presentación institucional del talento humano -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wide">
+                        Talento Humano Certificado
+                    </span>
+
+                    <h2 class="text-3xl sm:text-4xl font-black text-gray-900 leading-tight">
+                        Personal Capacitado de 
+                        <span class="block mt-1">
+                            <span class="text-blue-700">SAMI</span><span class="text-red-600">VITAL</span> <span class="text-blue-700 text-2xl font-bold">S.A.S.</span>
+                        </span>
+                    </h2>
+
+                    <p class="text-gray-600 text-base leading-relaxed">
+                        Nuestro equipo humano está conformado por tripulación asistencial y personal operativo preparado en protocolos de atención, bioseguridad, soporte vital y respuesta en campo.
+                    </p>
+
+                    <div class="space-y-3 pt-1">
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-blue-700 shadow-sm">
+                            <h3 class="font-bold text-gray-900 text-sm uppercase tracking-wide">Atención y Soporte Clínico</h3>
+                            <p class="text-gray-600 text-sm mt-1">Acompañamiento responsable y técnico en traslados asistenciales básicos y medicalizados.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-red-600 shadow-sm">
+                            <h3 class="font-bold text-gray-900 text-sm uppercase tracking-wide">Operación en Campo y Logística</h3>
+                            <p class="text-gray-600 text-sm mt-1">Personal en terreno, puestos operativos y articulación logística para actuar con orden y oportunidad.</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-blue-700 shadow-sm">
+                            <h3 class="font-bold text-gray-900 text-sm uppercase tracking-wide">Vocación y Trato Humanizado</h3>
+                            <p class="text-gray-600 text-sm mt-1">Cercanía, ética profesional y respeto por cada paciente, familia y entidad aliada.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Muestra curada del equipo con descripción y miniaturas -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-xl border border-gray-200/80">
+                        
+                        <div class="relative rounded-xl overflow-hidden bg-gray-900 h-72 sm:h-96">
+                            <img id="fotoPersonalPrincipal" 
+                                 src="assets/img_personal_/15.jpg" 
+                                 alt="Equipo operativo y unidad de SAMIVITAL S.A.S." 
+                                 class="w-full h-full object-cover transition-all duration-300">
+                            <span id="etiquetaPersonal" class="absolute top-3 left-3 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                Operación y Tripulación
+                            </span>
+
+                            <button type="button"
+                                    onclick="cambiarFotoPersonal(-1)" 
+                                    class="absolute left-3 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 font-bold w-9 h-9 rounded-full shadow flex items-center justify-center cursor-pointer transition-all"
+                                    title="Anterior">
+                                ❮
+                            </button>
+                            <button type="button"
+                                    onclick="cambiarFotoPersonal(1)" 
+                                    class="absolute right-3 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 font-bold w-9 h-9 rounded-full shadow flex items-center justify-center cursor-pointer transition-all"
+                                    title="Siguiente">
+                                ❯
+                            </button>
+                        </div>
+
+                        <!-- Pie de foto descriptivo -->
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mt-4 pb-4 border-b border-gray-100">
+                            <p id="textoPersonalPrincipal" class="text-sm font-semibold text-gray-800">
+                                Tripulación y unidad operativa dispuesta para atención en campo.
+                            </p>
+                            <span id="contadorPersonal" class="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full w-fit">
+                                Foto 1 de 10
+                            </span>
+                        </div>
+
+                        <!-- Tira de miniaturas del personal -->
+                        <div class="grid grid-cols-5 sm:grid-cols-10 gap-2 mt-4">
+                            <img onclick="seleccionarFotoPersonal(0)" src="assets/img_personal_/15.jpg" alt="Equipo 15" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer ring-2 ring-blue-700 opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(1)" src="assets/img_personal_/14.jpg" alt="Equipo 14" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(2)" src="assets/img_personal_/16.jpg" alt="Equipo 16" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(3)" src="assets/img_personal_/19.jpg" alt="Equipo 19" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(4)" src="assets/img_personal_/23.jpg" alt="Equipo 23" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(5)" src="assets/img_personal_/24.jpg" alt="Equipo 24" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(6)" src="assets/img_personal_/25.jpg" alt="Equipo 25" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(7)" src="assets/img_personal_/26.jpg" alt="Equipo 26" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(8)" src="assets/img_personal_/27.jpg" alt="Equipo 27" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                            <img onclick="seleccionarFotoPersonal(9)" src="assets/img_personal_/28.jpg" alt="Equipo 28" class="thumb-per h-12 w-full object-cover rounded-lg cursor-pointer opacity-60 hover:opacity-100 transition-all">
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: NORMATIVAS -->
+    <section id="normativas" class="bg-white py-14 lg:py-20 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Encabezado de la sección -->
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wide">
+                    Respaldo Legal y Cumplimiento
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-3">
+                    Normativas
+                </h2>
+                <p class="text-gray-600 text-base sm:text-lg mt-3 leading-relaxed">
+                    Operamos bajo lineamientos legales y estándares de calidad orientados a garantizar un servicio transparente, formal y seguro.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Marco Normativo -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200/80 hover:border-blue-300 transition-colors">
+                    <span class="text-xs font-black uppercase tracking-wider text-blue-700">Salud y Habilitación</span>
+                    <h3 class="text-lg font-bold text-gray-900 mt-1.5">Estándares Asistenciales</h3>
+                    <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                        Alineación con requisitos de habilitación y prestación de servicios de salud en Colombia.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200/80 hover:border-red-300 transition-colors">
+                    <span class="text-xs font-black uppercase tracking-wider text-red-600">Transporte Asistencial</span>
+                    <h3 class="text-lg font-bold text-gray-900 mt-1.5">Unidades TAB y TAM</h3>
+                    <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                        Condiciones técnicas, dotación biomédica y operación segura para traslados básicos y medicalizados.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200/80 hover:border-blue-300 transition-colors">
+                    <span class="text-xs font-black uppercase tracking-wider text-blue-700">Seguridad y Bioseguridad</span>
+                    <h3 class="text-lg font-bold text-gray-900 mt-1.5">Protocolos Operativos</h3>
+                    <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                        Limpieza, desinfección, manejo de residuos y prevención de riesgos en cada atención y traslado.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200/80 hover:border-red-300 transition-colors">
+                    <span class="text-xs font-black uppercase tracking-wider text-red-600">Transparencia</span>
+                    <h3 class="text-lg font-bold text-gray-900 mt-1.5">Ética y Datos Personales</h3>
+                    <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                        Confidencialidad de la información, trato responsable y atención clara a usuarios y entidades.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: CONTACTO DIRECTO Y PAGOS (NEQUI / DAVIPLATA) -->
+    <section id="contacto-pagos" class="bg-gray-50 py-14 lg:py-20 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Encabezado -->
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wide">
+                    Canales Oficiales y Pagos
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-black text-gray-900 mt-3">
+                    Contacto y Medios de Pago de <span class="text-blue-700">SAMI</span><span class="text-red-600">VITAL</span> <span class="text-blue-700 text-2xl sm:text-3xl font-bold">S.A.S.</span>
+                </h2>
+                <p class="text-gray-600 text-base sm:text-lg mt-3 leading-relaxed">
+                    Comunícate con nuestra línea disponible 24/7, solicita cotizaciones por correo o realiza pagos y abonos mediante Nequi y Daviplata.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                <!-- Columna Izquierda: Contacto directo y correo -->
+                <div class="lg:col-span-5 bg-white p-6 sm:p-8 rounded-2xl border border-gray-200 shadow-sm space-y-5">
+                    <h3 class="text-xl font-black text-gray-900">Canales de Atención</h3>
+
+                    <div class="space-y-4 text-sm">
+                        <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                            <p class="text-xs font-bold uppercase text-red-600">Línea de Emergencia y Cotizaciones 24/7</p>
+                            <a href="tel:+573112865633" class="text-base font-black text-gray-900 hover:text-red-600 block mt-1">
+                                +57 311 286 5633
+                            </a>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                            <p class="text-xs font-bold uppercase text-blue-700">Correo Electrónico Oficial</p>
+                            <a href="mailto:paramedico136@gmail.com?subject=Solicitud%20de%20servicio%20-%20SAMIVITAL%20S.A.S." 
+                               class="text-base font-bold text-gray-900 hover:text-blue-700 break-all block mt-1">
+                                paramedico136@gmail.com
+                            </a>
+                            <button type="button"
+                                    onclick="copiarTexto('paramedico136@gmail.com', 'estadoCopiaCorreo')"
+                                    class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold bg-blue-50 hover:bg-blue-100 text-blue-700 px-3 py-1.5 rounded-lg cursor-pointer transition-colors">
+                                📋 Copiar correo
+                            </button>
+                            <span id="estadoCopiaCorreo" class="ml-2 text-xs font-semibold text-green-700"></span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <a href="https://wa.me/573112865633?text=Hola%20SAMIVITAL%20S.A.S.,%20deseo%20confirmar%20un%20pago%20o%20solicitar%20información" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="flex-1 text-center bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-3 rounded-xl text-sm transition-colors">
+                            💬 Enviar Comprobante
+                        </a>
+                        <a href="mailto:paramedico136@gmail.com" 
+                           class="flex-1 text-center bg-blue-700 hover:bg-blue-800 text-white font-bold px-4 py-3 rounded-xl text-sm transition-colors">
+                            ✉️ Escribir Correo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Nequi y Daviplata con número seleccionable sin +57 -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl border border-gray-200 shadow-sm space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Billeteras Digitales</span>
+                            <h3 class="text-xl font-black text-gray-900 mt-0.5">Pagos por Nequi y Daviplata</h3>
+                        </div>
+                        <span class="bg-red-50 text-red-700 text-xs font-bold px-3 py-1 rounded-full">
+                            Sin código +57 al pegar
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <!-- Nequi -->
+                        <div class="p-5 rounded-2xl border border-blue-200 bg-blue-50/40 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-black text-blue-900">Nequi</span>
+                                <span class="text-xs font-bold bg-blue-700 text-white px-2.5 py-0.5 rounded-full">Código Nequi</span>
+                            </div>
+
+                            <div class="rounded-xl overflow-hidden bg-white border border-blue-100 h-44 flex items-center justify-center p-2">
+                                <img src="assets/img_bancos_/nequi105.jpg" 
+                                     alt="Código de pago Nequi SAMIVITAL S.A.S." 
+                                     class="w-full h-full object-contain rounded-lg">
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-white border border-blue-200">
+                                <p class="text-[11px] font-bold uppercase text-gray-500">Número Nequi (sin +57)</p>
+                                <p id="valorNequiLimpio" class="text-base font-black text-gray-900 tracking-wider select-text cursor-text mt-0.5">3112865633</p>
+                            </div>
+                        </div>
+
+                        <!-- Daviplata -->
+                        <div class="p-5 rounded-2xl border border-red-200 bg-red-50/40 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-black text-red-700">Daviplata</span>
+                                <span class="text-xs font-bold bg-red-600 text-white px-2.5 py-0.5 rounded-full">Código Daviplata</span>
+                            </div>
+
+                            <div class="rounded-xl overflow-hidden bg-white border border-red-100 h-44 flex items-center justify-center p-2">
+                                <img src="assets/img_bancos_/davipata106.jpg" 
+                                     alt="Código de pago Daviplata SAMIVITAL S.A.S." 
+                                     class="w-full h-full object-contain rounded-lg">
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-white border border-red-200">
+                                <p class="text-[11px] font-bold uppercase text-gray-500">Número Daviplata (sin +57)</p>
+                                <p id="valorDaviplataLimpio" class="text-base font-black text-gray-900 tracking-wider select-text cursor-text mt-0.5">3112865633</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-gray-50 border border-gray-200/80 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                        <strong>Paso posterior al pago:</strong> Envía el comprobante al WhatsApp <span class="font-semibold text-gray-900">+57 311 286 5633</span> o al correo <span class="font-semibold text-gray-900">paramedico136@gmail.com</span> indicando el nombre del paciente o servicio contratado.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="bg-gray-900 text-gray-300 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- Identidad y Cobertura -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="assets/Logo/logo.jpg" 
+                             alt="Logo SAMIVITAL S.A.S." 
+                             class="w-11 h-11 rounded-full object-cover border border-gray-700 shrink-0">
+                        <span class="text-xl font-black text-white tracking-wider">
+                            SAMI<span class="text-red-500">VITAL</span> <span class="text-blue-400 text-sm font-semibold">S.A.S.</span>
+                        </span>
+                    </div>
+
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        <strong class="text-gray-200">Cobertura operativa:</strong> Prestamos atención asistencial, unidades TAB/TAM y respaldo oportuno en <strong class="text-gray-200">Bogotá D.C., alrededores y a nivel nacional</strong>, adaptándonos a los requerimientos de cada traslado o servicio solicitado.
+                    </p>
+                </div>
+
+                <!-- Accesos Rápidos a Ventanas -->
+                <div class="md:col-span-3 space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-blue-400">Accesos Rápidos</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li>
+                            <button type="button" onclick="abrirModal('modalServicios')" class="hover:text-white transition-colors cursor-pointer">
+                                Servicios
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="abrirModal('modalCobertura')" class="hover:text-white transition-colors cursor-pointer">
+                                Cobertura
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="abrirModal('modalEmpresa')" class="hover:text-white transition-colors cursor-pointer">
+                                ¿Quiénes somos?
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contacto Directo 24/7 -->
+                <div class="md:col-span-4 space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-red-400">Contacto 24/7</h3>
+                    <div class="space-y-2 text-sm">
+                        <p>
+                            <span class="text-gray-400">Línea disponible:</span>
+                            <a href="tel:+573112865633" class="text-white font-bold hover:text-red-400 ml-1">+57 311 286 5633</a>
+                        </p>
+                        <p class="break-all">
+                            <span class="text-gray-400">Correo:</span>
+                            <a href="mailto:paramedico136@gmail.com" class="text-blue-300 font-semibold hover:text-white ml-1">paramedico136@gmail.com</a>
+                        </p>
+                        <div class="pt-2">
+                            <a href="https://wa.me/573112865633?text=Hola%20SAMIVITAL%20S.A.S.,%20necesito%20información%20sobre%20un%20servicio" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-2 rounded-lg text-xs transition-colors">
+                                💬 WhatsApp 24/7
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-500">
+                <p>© <span id="anioActual">2026</span> SAMIVITAL S.A.S. Todos los derechos reservados.</p>
+                <p>Atención prehospitalaria y traslados asistenciales · Bogotá D.C., alrededores y nivel nacional.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- VENTANA FLOTANTE (MODAL) SOBRE LA EMPRESA -->
+    <div id="modalEmpresa" class="modal-ventana hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+            <button type="button" onclick="cerrarModal('modalEmpresa')" 
+                    class="absolute top-4 right-4 text-gray-400 hover:text-red-600 font-bold text-xl w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors cursor-pointer"
+                    title="Cerrar ventana">
+                ✕
+            </button>
+
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full uppercase">Sobre Nosotros</span>
+            <h2 class="text-2xl font-black text-gray-900 mt-3">
+                <span class="text-blue-700">SAMI</span><span class="text-red-600">VITAL</span> <span class="text-blue-700 text-base font-semibold">S.A.S.</span>
+            </h2>
+            
+            <p class="mt-4 text-gray-600 text-sm sm:text-base leading-relaxed">
+                Somos una empresa especializada en la prestación de servicios de <strong>transporte asistencial básico (TAB) y medicalizado (TAM)</strong>, comprometidos con salvar vidas y brindar atención prehospitalaria oportuna, segura y humanizada las 24 horas del día.
+            </p>
+
+            <div class="mt-5 bg-gray-50 p-4 rounded-xl border border-gray-100 space-y-2 text-sm text-gray-700">
+                <p>✅ <strong>Personal Calificado:</strong> Médicos, enfermeros y paramédicos certificados.</p>
+                <p>✅ <strong>Flota Moderna:</strong> Unidades equipadas con tecnología biomédica de vanguardia.</p>
+                <p>✅ <strong>Disponibilidad Total:</strong> Cobertura en Bogotá D.C., alrededores y nivel nacional 24/7.</p>
+            </div>
+
+            <div class="mt-6 text-right">
+                <button type="button" onclick="cerrarModal('modalEmpresa')" class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold px-5 py-2 rounded-lg text-sm transition-colors cursor-pointer">
+                    Entendido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- VENTANA FLOTANTE (MODAL) DE COBERTURA Y MAPA -->
+    <div id="modalCobertura" class="modal-ventana hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="cerrarModal('modalCobertura')" 
+                    class="absolute top-4 right-4 text-gray-400 hover:text-red-600 font-bold text-xl w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors cursor-pointer"
+                    title="Cerrar ventana">
+                ✕
+            </button>
+
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full uppercase">Área de Operación</span>
+            <h2 class="text-2xl font-black mt-3">
+                COBERTURA <span class="text-blue-700">SAMI</span><span class="text-red-600">VITAL</span> <span class="text-blue-700 text-base font-semibold">S.A.S.</span>
+            </h2>
+            
+            <div class="mt-4 space-y-3 text-sm sm:text-base text-gray-600">
+                <p>📍 <strong>Bogotá D.C.:</strong> Presencia y atención asistencial continua en la ciudad con disponibilidad 24/7.</p>
+                <p>🚐 <strong>Alrededores:</strong> Desplazamiento y cubrimiento asistencial hacia municipios y sectores cercanos a Bogotá D.C.</p>
+                <p>🇨🇴 <strong>Nivel Nacional:</strong> Traslados y servicios programados o asistenciales hacia distintas ciudades y regiones del país.</p>
+            </div>
+
+            <div class="mt-5 rounded-xl overflow-hidden border border-gray-200 shadow-inner h-56 sm:h-64 w-full">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254508.39280650613!2d-74.24789655790045!3d4.64862594373708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d635520a33914!2zQm9nb3TDoSwgRC5DLg!5e0!3m2!1ses!2sco!4v1700000000000!5m2!1ses!2sco" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+                <a href="https://wa.me/573112865633?text=Hola%20SAMIVITAL%20S.A.S.,%20quisiera%20cotizar%20un%20traslado%20desde/hacia..." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full sm:w-auto text-center bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors">
+                    💬 Consultar Ruta por WhatsApp
+                </a>
+                <button type="button" onclick="cerrarModal('modalCobertura')" class="w-full sm:w-auto bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold px-5 py-2.5 rounded-lg text-sm transition-colors cursor-pointer">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- VENTANA FLOTANTE (MODAL) DE SERVICIOS -->
+    <div id="modalServicios" class="modal-ventana hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="cerrarModal('modalServicios')" 
+                    class="absolute top-4 right-4 text-gray-400 hover:text-red-600 font-bold text-xl w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors cursor-pointer"
+                    title="Cerrar ventana">
+                ✕
+            </button>
+
+            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full uppercase">Portafolio 24/7</span>
+            <h2 class="text-2xl font-black mt-3">
+                SERVICIOS <span class="text-blue-700">SAMI</span><span class="text-red-600">VITAL</span> <span class="text-blue-700 text-base font-semibold">S.A.S.</span>
+            </h2>
+
+            <div class="mt-4 space-y-3 text-sm sm:text-base text-gray-700">
+                <div class="p-3.5 rounded-xl bg-gray-50 border border-gray-100">
+                    <p class="font-bold text-gray-900">🩺 Cubrimiento y servicios relacionados con la salud</p>
+                    <p class="text-sm text-gray-600 mt-1">Atención y respaldo asistencial oportuno para pacientes, familias e instituciones.</p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-blue-50/60 border border-blue-100">
+                    <p class="font-bold text-blue-900">🚑 (TAB) Traslado asistencia básico</p>
+                    <p class="text-sm text-gray-600 mt-1">Traslado programado o asistencial de pacientes sin riesgo vital inminente, con tripulación capacitada.</p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-red-50/60 border border-red-100">
+                    <p class="font-bold text-red-900">🏥 (TAM) Traslado asistencia médica</p>
+                    <p class="text-sm text-gray-600 mt-1">Unidad medicalizada con soporte vital y personal médico para traslados de mayor complejidad.</p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-gray-50 border border-gray-100">
+                    <p class="font-bold text-gray-900">🎟️ Cubrimiento de Eventos</p>
+                    <p class="text-sm text-gray-600 mt-1">Respaldo preventivo en eventos culturales, deportivos y reuniones sociales.</p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-gray-50 border border-gray-100">
+                    <p class="font-bold text-gray-900">🛡️ Apoyo y cubrimiento de Áreas protegidas</p>
+                    <p class="text-sm text-gray-600 mt-1">Cobertura asistencial continua para empresas, conjuntos, instalaciones o zonas protegidas.</p>
+                </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+                <a href="https://wa.me/573112865633?text=Hola%20SAMIVITAL%20S.A.S.,%20quisiera%20cotizar%20un%20servicio%20de..." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full sm:w-auto text-center bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors">
+                    💬 Solicitar Servicio por WhatsApp
+                </a>
+                <button type="button" onclick="cerrarModal('modalServicios')" class="w-full sm:w-auto bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold px-5 py-2.5 rounded-lg text-sm transition-colors cursor-pointer">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const fotosAmbulancias = [
+            'assets/img_ambulancias_/1.jpg',
+            'assets/img_ambulancias_/2.jpg',
+            'assets/img_ambulancias_/3.jpg',
+            'assets/img_ambulancias_/4.jpg',
+            'assets/img_ambulancias_/5.jpg',
+            'assets/img_ambulancias_/6.jpg',
+            'assets/img_ambulancias_/7.jpg',
+            'assets/img_ambulancias_/8.jpg',
+            'assets/img_ambulancias_/29.jpg'
+        ];
+        let indiceAmbulancia = 0;
+
+        function seleccionarFotoAmbulancia(indice) {
+            indiceAmbulancia = indice;
+            document.getElementById('fotoAmbulanciaPrincipal').src = fotosAmbulancias[indiceAmbulancia];
+            const miniaturas = document.querySelectorAll('.thumb-amb');
+            miniaturas.forEach((img, i) => {
+                if (i === indiceAmbulancia) {
+                    img.classList.add('ring-2', 'ring-blue-700', 'opacity-100');
+                    img.classList.remove('opacity-60');
+                } else {
+                    img.classList.remove('ring-2', 'ring-blue-700', 'opacity-100');
+                    img.classList.add('opacity-60');
+                }
+            });
+        }
+
+        function cambiarFotoAmbulancia(direccion) {
+            indiceAmbulancia = (indiceAmbulancia + direccion + fotosAmbulancias.length) % fotosAmbulancias.length;
+            seleccionarFotoAmbulancia(indiceAmbulancia);
+        }
+
+        const galeriaPersonal = [
+            {
+                src: 'assets/img_personal_/15.jpg',
+                etiqueta: 'Operación y Tripulación',
+                texto: 'Tripulación y unidad operativa dispuesta para atención en campo.'
+            },
+            {
+                src: 'assets/img_personal_/14.jpg',
+                etiqueta: 'Puesto Operativo',
+                texto: 'Personal en punto de control y cobertura asistencial.'
+            },
+            {
+                src: 'assets/img_personal_/16.jpg',
+                etiqueta: 'Despliegue en Terreno',
+                texto: 'Unidad móvil y equipo operativo en zona de cobertura.'
+            },
+            {
+                src: 'assets/img_personal_/19.jpg',
+                etiqueta: 'Coordinación y Registro',
+                texto: 'Verificación y control operativo durante la jornada.'
+            },
+            {
+                src: 'assets/img_personal_/23.jpg',
+                etiqueta: 'Cobertura Especializada',
+                texto: 'Presencia operativa y respaldo asistencial en plataforma.'
+            },
+            {
+                src: 'assets/img_personal_/24.jpg',
+                etiqueta: 'Capacitación y Reunión',
+                texto: 'Socialización de protocolos, seguridad y coordinación del equipo.'
+            },
+            {
+                src: 'assets/img_personal_/25.jpg',
+                etiqueta: 'Equipo en Campo',
+                texto: 'Grupo operativo uniformado y preparado para la atención.'
+            },
+            {
+                src: 'assets/img_personal_/26.jpg',
+                etiqueta: 'Disponibilidad de Unidad',
+                texto: 'Apoyo logístico y disposición de unidad asistencial.'
+            },
+            {
+                src: 'assets/img_personal_/27.jpg',
+                etiqueta: 'Gestión y Seguimiento',
+                texto: 'Coordinación administrativa y control operativo.'
+            },
+            {
+                src: 'assets/img_personal_/28.jpg',
+                etiqueta: 'Trabajo en Equipo',
+                texto: 'Personal comprometido con el servicio oportuno y seguro.'
+            }
+        ];
+        let indicePersonal = 0;
+
+        function seleccionarFotoPersonal(indice) {
+            indicePersonal = indice;
+            const item = galeriaPersonal[indicePersonal];
+            document.getElementById('fotoPersonalPrincipal').src = item.src;
+            document.getElementById('etiquetaPersonal').textContent = item.etiqueta;
+            document.getElementById('textoPersonalPrincipal').textContent = item.texto;
+            document.getElementById('contadorPersonal').textContent = `Foto ${indicePersonal + 1} de ${galeriaPersonal.length}`;
+
+            const miniaturasPer = document.querySelectorAll('.thumb-per');
+            miniaturasPer.forEach((img, i) => {
+                if (i === indicePersonal) {
+                    img.classList.add('ring-2', 'ring-blue-700', 'opacity-100');
+                    img.classList.remove('opacity-60');
+                } else {
+                    img.classList.remove('ring-2', 'ring-blue-700', 'opacity-100');
+                    img.classList.add('opacity-60');
+                }
+            });
+        }
+
+        function cambiarFotoPersonal(direccion) {
+            indicePersonal = (indicePersonal + direccion + galeriaPersonal.length) % galeriaPersonal.length;
+            seleccionarFotoPersonal(indicePersonal);
+        }
+
+        function copiarTexto(valor, idEstado) {
+            const destino = document.getElementById(idEstado);
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(valor).then(() => {
+                    if (destino) destino.textContent = '¡Copiado!';
+                }).catch(() => {
+                    if (destino) destino.textContent = 'Cópialo manualmente: ' + valor;
+                });
+            } else if (destino) {
+                destino.textContent = 'Copia manualmente: ' + valor;
+            }
+        }
+
+        function abrirModal(idModal) {
+            document.getElementById(idModal).classList.remove('hidden');
+        }
+
+        function cerrarModal(idModal) {
+            document.getElementById(idModal).classList.add('hidden');
+        }
+
+        window.addEventListener('click', function(evento) {
+            if (evento.target.classList.contains('modal-ventana')) {
+                evento.target.classList.add('hidden');
+            }
+        });
+
+        const elAnio = document.getElementById('anioActual');
+        if (elAnio) {
+            elAnio.textContent = new Date().getFullYear();
+        }
+    </script>
+
+</body>
+</html>
